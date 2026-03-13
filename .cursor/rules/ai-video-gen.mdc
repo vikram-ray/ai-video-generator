@@ -1,0 +1,14 @@
+---
+description: Create explainer videos from a topic using Remotion and ElevenLabs. Follow prompts/CREATE_VIDEO.md when the user asks to create a video or provides a topic.
+alwaysApply: true
+---
+
+# AI Video Gen — Use Cursor to Create Video
+
+When the user asks to **create a video** or gives a **topic** for an explainer video (e.g. "How Persia became modern Iran", "Why Dubai has no income tax"):
+
+1. **Follow the instruction file:** [prompts/CREATE_VIDEO.md](prompts/CREATE_VIDEO.md)
+2. Create the script data, video composition, Root registration, voiceover script, and npm scripts as specified there.
+3. Create new layout components in `src/remotion/components/layouts/` only if the topic needs a distinct visual style; otherwise reuse StatCard, BigStatement, TypewriterBlock, SplitReveal, QuoteSlam.
+
+After generating the video, tell the user to run `npm run voiceover:<topic-slug>` then `npm run studio` and `npm run render:<topic-slug>`.
